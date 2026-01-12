@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sakisi Wakalumbeta - Saxophone Services</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: yellow;
+    }
+
+    .navbar {
+      overflow: hidden;
+      background-color: blue;
+    }
+
+    .navbar a {
+      float: left;
+      display: block;
+      color: yellow;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      background-color: blue;
+      color: black;
+    }
+
+    .hero {
+      background-color: blue;
+      color: white;
+      padding: 60px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .services {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .services h2 {
+      margin-bottom: 20px;
+    }
+
+    .service-box {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      display: inline-block;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .gallery {
+      padding: 40px;
+      background-color: blue;
+    }
+
+    .gallery h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .gallery-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .gallery-row img {
+      width: 300px;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery-row img:hover {
+      transform: scale(1.05);
+    }
+
+    .contact {
+      background: #333;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .contact input, .contact textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .contact button {
+      padding: 10px 20px;
+      background: blue;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background: yellow;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<div class="navbar">
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- Hero Section -->
+<div class="hero" id="home">
+  <h1>Sakisi Wakalumbeta</h1>
+  <p>Professional Saxophone Services for Events, Concerts & Private Gatherings</p>
+</div>
+
+<!-- Services Section -->
+<div class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="service-box">
+    <h3>Weddings</h3>
+    <p>Elegant saxophone music to make your special day unforgettable.</p>
+  </div>
+  <div class="service-box">
+    <h3>Corporate Events</h3>
+    <p>Create a classy atmosphere with live saxophone performances.</p>
+  </div>
+  <div class="service-box">
+    <h3>Private Parties</h3>
+    <p>Bring soulful jazz and smooth tunes to your celebrations.</p>
+  </div>
+</div>
+
+<!-- Gallery Section -->
+<div class="gallery" id="gallery">
+  <h2>Performance Gallery</h2>
+  <div class="gallery-row">
+    <img src="image1.jpeg" alt="Live performance in yellow vest">
+    <img src="image2.jpeg" alt="Thumbs-up saxophone pose in purple outfit">
+    <img src="image3.jpeg" alt="Gray shirt saxophone session">
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="email" placeholder="Your Email" required><br>
+    <textarea placeholder="Your Message" rows="5" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+</body>
+</html>
